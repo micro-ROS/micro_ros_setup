@@ -88,7 +88,7 @@ This package targets the **ROS 2** installation. ROS 2 supported distributions a
 | Humble       | Supported | `humble`   |
 | Iron         | EOL       | `iron`     |
 | Jazzy        | Supported | `jazzy`    |
-| Kilted       | Supported | `kilted`   |
+| Kilted       | EOL       | `kilted`   |
 | Lyrical      | Supported | `lyrical`  |
 | Rolling      | Supported | `rolling`  |
 

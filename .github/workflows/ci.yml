@@ -42,6 +42,18 @@ jobs:
           apt-get install -y /tmp/ros2-apt-source.deb
 
       - uses: ros-tooling/setup-ros@0.7.19
+        id: setup_ros
+        continue-on-error: true
+        with:
+          use-ros2-testing: false
+          required-ros-distributions: ${{ env.ROS_DISTRO }}
+
+      # Retry setup-ros once: its apt install sometimes hits Ubuntu mirrors mid-sync (404s)
+      - if: steps.setup_ros.outcome == 'failure'
+        run: sleep 120
+
+      - if: steps.setup_ros.outcome == 'failure'
+        uses: ros-tooling/setup-ros@0.7.19
         with:
           use-ros2-testing: false
           required-ros-distributions: ${{ env.ROS_DISTRO }}
@@ -96,6 +108,18 @@ jobs:
           apt-get install -y /tmp/ros2-apt-source.deb
 
       - uses: ros-tooling/setup-ros@0.7.19
+        id: setup_ros
+        continue-on-error: true
+        with:
+          use-ros2-testing: false
+          required-ros-distributions: ${{ env.ROS_DISTRO }}
+
+      # Retry setup-ros once: its apt install sometimes hits Ubuntu mirrors mid-sync (404s)
+      - if: steps.setup_ros.outcome == 'failure'
+        run: sleep 120
+
+      - if: steps.setup_ros.outcome == 'failure'
+        uses: ros-tooling/setup-ros@0.7.19
         with:
           use-ros2-testing: false
           required-ros-distributions: ${{ env.ROS_DISTRO }}
@@ -253,6 +277,18 @@ jobs:
           apt-get install -y /tmp/ros2-apt-source.deb
 
       - uses: ros-tooling/setup-ros@0.7.19
+        id: setup_ros
+        continue-on-error: true
+        with:
+          use-ros2-testing: false
+          required-ros-distributions: ${{ env.ROS_DISTRO }}
+
+      # Retry setup-ros once: its apt install sometimes hits Ubuntu mirrors mid-sync (404s)
+      - if: steps.setup_ros.outcome == 'failure'
+        run: sleep 120
+
+      - if: steps.setup_ros.outcome == 'failure'
+        uses: ros-tooling/setup-ros@0.7.19
         with:
           use-ros2-testing: false
           required-ros-distributions: ${{ env.ROS_DISTRO }}
