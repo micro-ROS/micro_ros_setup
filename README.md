@@ -88,7 +88,15 @@ This package targets the **ROS 2** installation. ROS 2 supported distributions a
 | Foxy         | Supported | `foxy`     |
 | Galactic     | EOL       | `galactic` |
 | Humble       | Supported | `humble`   |
+<<<<<<< HEAD
 | Rolling      | Supported | `main`     |
+=======
+| Iron         | EOL       | `iron`     |
+| Jazzy        | Supported | `jazzy`    |
+| Kilted       | EOL       | `kilted`   |
+| Lyrical      | Supported | `lyrical`  |
+| Rolling      | Supported | `rolling`  |
+>>>>>>> 01bd24b (Update CI and remove Kilted (#849))
 
 Some other prerequisites needed for building a firmware using this package are:
 
