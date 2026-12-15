@@ -55,9 +55,7 @@ jobs:
       - if: steps.setup_ros.outcome == 'failure'
         uses: ros-tooling/setup-ros@0.7.19
         with:
-          # Revert "use-ros2-testing: true" once Rolling
-          # syncs to the main repository
-          use-ros2-testing: true
+          use-ros2-testing: false
           required-ros-distributions: ${{ env.ROS_DISTRO }}
 
       - name: Dependencies
@@ -123,9 +121,7 @@ jobs:
       - if: steps.setup_ros.outcome == 'failure'
         uses: ros-tooling/setup-ros@0.7.19
         with:
-          # Revert "use-ros2-testing: true" once Rolling
-          # syncs to the main repository
-          use-ros2-testing: true
+          use-ros2-testing: false
           required-ros-distributions: ${{ env.ROS_DISTRO }}
 
       - name: dependencies
@@ -294,9 +290,7 @@ jobs:
       - if: steps.setup_ros.outcome == 'failure'
         uses: ros-tooling/setup-ros@0.7.19
         with:
-          # Revert "use-ros2-testing: true" once Rolling
-          # syncs to the main repository
-          use-ros2-testing: true
+          use-ros2-testing: false
           required-ros-distributions: ${{ env.ROS_DISTRO }}
 
       - name: Dependencies
