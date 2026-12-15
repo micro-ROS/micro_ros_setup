@@ -10,14 +10,11 @@ on:
 
 jobs:
 
-<<<<<<< HEAD
-=======
     Lyrical:
         uses: micro-ROS/micro_ros_setup/.github/workflows/ci.yml@lyrical
         with:
             ci_target_ref: 'lyrical'
 
->>>>>>> 01bd24b (Update CI and remove Kilted (#849))
     Jazzy:
         uses: micro-ROS/micro_ros_setup/.github/workflows/ci.yml@jazzy
         with:
