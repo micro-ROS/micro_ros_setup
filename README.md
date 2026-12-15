@@ -85,10 +85,14 @@ This package targets the **ROS 2** installation. ROS 2 supported distributions a
 | ------------ | --------- | ---------- |
 | Crystal      | EOL       | `crystal`  |
 | Dashing      | EOL       | `dashing`  |
-| Foxy         | Supported | `foxy`     |
+| Foxy         | EOL       | `foxy`     |
 | Galactic     | EOL       | `galactic` |
 | Humble       | Supported | `humble`   |
-| Rolling      | Supported | `main`     |
+| Iron         | EOL       | `iron`     |
+| Jazzy        | Supported | `jazzy`    |
+| Kilted       | EOL       | `kilted`   |
+| Lyrical      | Supported | `lyrical`  |
+| Rolling      | Supported | `rolling`  |
 
 Some other prerequisites needed for building a firmware using this package are:
 
